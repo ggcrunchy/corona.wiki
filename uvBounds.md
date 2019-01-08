@@ -1,1 +1,5 @@
-TODO: fill in!
+This would be something akin to [contentBounds](https://docs.coronalabs.com/api/type/DisplayObject/contentBounds.html), except in terms of texture coordinates, probably with members **uMin**, **vMin**, **uMax**, **vMax**. These would typically be in the range [0, 1], unless explicitly specified otherwise in a mesh. (Not sure about details for deformed quads.)
+
+It is often useful to have [0, 1] ranges in shaders, most typically of the standard horizontal and vertical sort. However, say with sprites, the extents supplied in the vertices are less than useful, since they might not start at 0, end at 1, or both. A decent compromise is to supply, say, the center (u, v) in the vertex userdata and extract the range in the vertex shader. Unfortunately, this requires some intrusive actions like grabbing all the frames we want from our sprite sheet data, normalizing them, etc, which is a bit of a Don't Repeat Yourself no-no and also just annoying to manage. Versus say setting our current frame, fetching the bounds, do a simple calculation, and set the userdata from there.
+
+On the topic of meshes there are probably some use cases of building them from sprites. However, the foregoing paragraph is my own main motivation.

@@ -28,8 +28,8 @@ P_UV vec4 v = CoronaGetVectorFromArray(CoronaVertexUserData.x);
 or more interestingly:
 ```
 P_UV vec4 v1 = CoronaGetVectorFromArray(CoronaVertexUserData.x), // Build a Catmull-Rom curve from four consecutive
-                                                                 // points, say; something else would be to build up
-                                                                 // vertex skinning weights with multiple indices
+                                                                 // points, say; another idea would be to build up
+                                                                 // vertex-skinning weights with multiple indices
           v2 = CoronaGetVectorFromArray(CoronaVertexUserData.x + 1.0),
           v3 = CoronaGetVectorFromArray(CoronaVertexUserData.x + 2.0),
           v4 = CoronaGetVectorFromArray(CoronaVertexUserData.x + 3.0);

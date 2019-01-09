@@ -1,1 +1,1 @@
-TODO: fill in!
+**TODO**: Exploring some ideas, e.g. does re-indexing make sense, or vertex cache optimization, etc.?

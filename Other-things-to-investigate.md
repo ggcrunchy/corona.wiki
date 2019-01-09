@@ -6,3 +6,6 @@ Skimming the hit test logic as well as that for fonts. The former is relevant to
 
 Also looking at text and where some sort of [advanced text support](http://feedback.coronalabs.com/forums/188732-corona-feature-requests-feedback/suggestions/4784694-display-newtext-advanced-options-justification) might fit in. I sort of see where the logic lies, although obviously it has implications such as the aforementioned hit testing. Both myself and others have dabbled in some plugins, released or not, so maybe would have some useful ideas here... wondering if some kind of in-between system is possible, perhaps with whatever the "custom display objects" stuff becomes.
 
+I wonder if an "I'm ready!" callback wouldn't be useful in some places, say with the splash plugin or asynchronous texture loads.
+
+Plugins-wise, I need to eventually nail down some edge cases that [luaproc](https://marketplace.coronalabs.com/corona-plugins/luaproc) needs to handle, painful as this sounds. :(

@@ -2,4 +2,20 @@
 
 Motivation: way to supply a lot of data to a shader, but less cumbersome than packing into a texture. Would be expensive to honor the per-primitive uniforms policy, so don't bother and just resync if dirty when shader becomes current. This is actually powerful in its own right. (In theory could share these on some hardware, but probably not worth going down that road?) Used it in a couple ways to great effect on a DX9 game to store connected geometry and "skin" it in motion.
 
+This goes roughly like:
+```
+graphics.defineEffect{ --[[ stuff ]], usesUniformArray = "vertex" }
+
+local state = graphics.getShaderState("filter.custom.MYSHADER")
+local n = state:GetUniformArraySize() -- vectors or maybe components
+
+for i = 1, n do -- don't necessarily know what we'll get (e.g. porting to several platforms), but can often
+                -- deal with small 4-element blocks or connected strips
+  state:SetValue(GET_A_VALUE()) -- curve components or something structured
+end
+
+rect1.fill.effect.index = 1 -- effect will use this to index a uniform (more usefully, might reference a few
+rect2.fill.effect.index = 2 -- at a time and connect them, e.g. averaging values along a curve)
+```
+
 How to populate? Probably table methods as per uniform userdata, but obvious candidate for [bytes arguments](https://github.com/ggcrunchy/corona/wiki/Bytes-style-arguments), too, especially if using say a C++ plugin to generate data anyway.

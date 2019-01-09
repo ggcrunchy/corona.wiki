@@ -1,4 +1,4 @@
-This is probably the sort of thing that needs to hide behind a ["can I even do this?" query](https://github.com/ggcrunchy/corona/wiki/getInfo), with much likelier success on desktop and console. These are basically just textures that don't map to [0, 1]. They're not really ideal for graphics, at least what you finally see, but rather for intermediate computations or as a poor man's compute.
+This is probably the sort of thing that needs to hide behind a ["can I even do this?" query](https://github.com/ggcrunchy/corona/wiki/getInfo()), with much likelier success on desktop and console. These are basically just textures that don't map to [0, 1]. They're not really ideal for graphics, at least what you finally see, but rather for intermediate computations or as a poor man's compute.
 
 As far as I can tell the shaders themselves wouldn't be noticeably different. Just from brainstorming I think this would most often be a canvas, probably providing one of the various floating-point formats as another argument. (Maybe even the exclusive option? Not sure.) I don't know if it would be common to pre-populate it, but some of the bytes stuff I mention elsewhere might help.
 

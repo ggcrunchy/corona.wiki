@@ -2,6 +2,6 @@ In some of my plugins I've provided low-level overloads or variants of some func
 
 At its simplest, this basically amounts to strings (read-only) or full userdata (read or write). On the implementation side either would have `lua_objlen()` for bounds-checking. Various utilities suggest themselves, some of which I probably have to hand.
 
-I'm thinking there are avenues for this, say a variant of the [capture](https://docs.coronalabs.com/api/library/display/capture.html) APIs that would dispense with the display object or file (I was asked questioned about something related in one of the aforementioned plugins) and supply the contents as a string or populating the userdata. Some of the other ideas I mention in the wiki would probably benefit as well, though obviously these are still nebulous.
+I'm thinking there are avenues for this, say a variant of the [capture](https://docs.coronalabs.com/api/library/display/capture.html) APIs that would dispense with the display object or file (I was asked about something to this effect with one of the aforementioned plugins) and supply the contents as a string or populating the userdata. Some of the other ideas I mention in the wiki would probably benefit as well, though obviously these are still nebulous.
 
 For reference, the protocol I followed is [as follows](https://ggcrunchy.github.io/corona-plugin-docs/DOCS/ByteReader/policy.html), but this is a bit more open-ended since it was meant to share among various plugins.

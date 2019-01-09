@@ -54,6 +54,8 @@ group2:insert(replicator.Inject()) -- will "re-draw" objects #1-N, but with what
 It would be up to the library to decide what's worth gathering, e.g. just images, sprites, and friends or even other commands. (Also, again, a few internal safeguards against malformed data should be provided.) In pseudo-code, the above
 might just put the appropriate display commands into its own storage then, if it finds an "Inject", emit them into the command buffer proper. The original versions would behave normally.
 
+(This would actually realize an [old proposal](http://feedback.coronalabs.com/forums/188732-corona-feature-requests-feedback/suggestions/3606178-copycat-object) of mine.)
+
 A more sophisticated example of the foregoing would be swap out the shaders, textures, or other properties of the gathered objects when injected. I don't have a great idea of how the API would look, but imagine a sort of "fat" commands, where the original display commands are nestled between a setup / restore command pair.
 
 Other example commands might be taking statistics / timings or monolithic actions such as a 3D scene or invocation of an external compute API.

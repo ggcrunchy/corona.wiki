@@ -1,1 +1,1 @@
-TODO: fill in!
+(This is exploring the idea proposed [here](http://feedback.coronalabs.com/forums/188732-corona-feature-requests-feedback/suggestions/11573091-custom-display-objects), in light of having begun to explore the source.)

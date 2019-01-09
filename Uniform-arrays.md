@@ -40,3 +40,5 @@ P_UV vec4 v1 = CoronaGetVectorFromArray(CoronaVertexUserData.x), // Build a Catm
 (In the example I mentioned above I also had a variant where geometry was stored in part of the array and indices in the other, allowing a crude form of instancing.)
 
 How to populate? Probably table methods as per uniform userdata, but obvious candidate for [bytes arguments](https://github.com/ggcrunchy/corona/wiki/Bytes-style-arguments), too, especially if using say a C++ plugin to generate data anyway.
+
+(This feature along with some of the ideas undergirding [custom display objects](https://github.com/ggcrunchy/corona/wiki/Custom-display-object), I think, are what I was getting at in the proposal made [here](http://feedback.coronalabs.com/forums/188732-corona-feature-requests-feedback/suggestions/7608987-display-object-instancing) and [here](http://feedback.coronalabs.com/forums/188732-corona-feature-requests-feedback/suggestions/7609740-display-object-instancing-part-2-adding-data), probably with power to spare.)

@@ -2,7 +2,7 @@
 
 **TODO**: [This](http://www.songho.ca/opengl/gl_pbo.html) and [this](https://stackoverflow.com/questions/47443422/pixelbuffer-object-and-glreadpixel-on-androidarcore-blocking) probably come up somewhere below.
 
-(This is also a rather large idea and even a rough draft is going to take some thought.)
+(This is a rather large idea and I don't even consider what follows a first draft.)
 
 It's looking like the practical way to effect this, rather than allow arbitrary Lua functions, is to emit custom commands (how to allocate and look these up?) into the buffer, then read them out again.
 

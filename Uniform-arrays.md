@@ -1,1 +1,5 @@
-TODO: fill in!
+**TODO**: Most of the uniforms go unused by Corona. Can grab these, but need to figure out how much space left to declare a big array of them before attempting to grab their location. Some suggestions this might be a guessing game, say since Android steals a few too?
+
+Motivation: way to supply a lot of data to a shader, but less cumbersome than packing into a texture. Would be expensive to honor the per-primitive uniforms policy, so don't bother and just resync if dirty when shader becomes current. This is actually powerful in its own right. (In theory could share these on some hardware, but probably not worth going down that road?) Used it in a couple ways to great effect on a DX9 game to store connected geometry and "skin" it in motion.
+
+How to populate? Probably table methods as per uniform userdata, but obvious candidate for bytes arguments, too, especially if using say a C++ plugin to generate data anyway.

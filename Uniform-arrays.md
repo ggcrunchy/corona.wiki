@@ -18,4 +18,25 @@ rect1.fill.effect.index = 1 -- effect will use this to index a uniform (more use
 rect2.fill.effect.index = 2 -- at a time and connect them, e.g. averaging values along a curve)
 ```
 
+Then in the shader:
+```
+P_UV vec4 v = CoronaGetVectorFromArray(CoronaVertexUserData.x);
+
+// Do something
+```
+
+or more interestingly:
+```
+P_UV vec4 v1 = CoronaGetVectorFromArray(CoronaVertexUserData.x), // Build a Catmull-Rom curve from four consecutive
+                                                                 // points, say; something else would be to build up
+                                                                 // vertex skinning weights with multiple indices
+          v2 = CoronaGetVectorFromArray(CoronaVertexUserData.x + 1.0),
+          v3 = CoronaGetVectorFromArray(CoronaVertexUserData.x + 2.0),
+          v4 = CoronaGetVectorFromArray(CoronaVertexUserData.x + 3.0);
+
+// Modify geometry
+```
+
+(In the example I mentioned above I also had a variant where geometry was stored in part of the array and indices in the other, allowing a crude form of instancing.)
+
 How to populate? Probably table methods as per uniform userdata, but obvious candidate for [bytes arguments](https://github.com/ggcrunchy/corona/wiki/Bytes-style-arguments), too, especially if using say a C++ plugin to generate data anyway.

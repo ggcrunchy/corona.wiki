@@ -5,3 +5,5 @@ At its simplest, this basically amounts to strings (read-only) or full userdata 
 I'm thinking there are avenues for this, say a variant of the [capture](https://docs.coronalabs.com/api/library/display/capture.html) APIs that would dispense with the display object or file (I was asked about something to this effect with one of the aforementioned plugins) and supply the contents as a string or by populating the userdata. Some of the other ideas I mention elsewhere in the wiki would probably benefit as well, though obviously these are still nebulous.
 
 For reference, the protocol I followed is [as follows](https://ggcrunchy.github.io/corona-plugin-docs/DOCS/ByteReader/policy.html), but this is a bit more heavyweight / open-ended since it was meant to share among various plugins.
+
+This is low- to medium-priority but is fairly minimal.

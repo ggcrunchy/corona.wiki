@@ -5,3 +5,5 @@ I've also come across some interesting "cache optimization" papers and repos but
 If [compute kernels](https://github.com/ggcrunchy/corona/wiki/Geometry-and-compute-kernels) became a thing, there might be some genuine opportunities.
 
 Also curious where [vertex formats](https://github.com/ggcrunchy/corona/wiki/Vertex-formats) might fit.
+
+At the moment, this is low-priority.

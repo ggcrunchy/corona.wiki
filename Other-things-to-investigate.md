@@ -7,3 +7,5 @@ Also looking at text and where some sort of [advanced text support](http://feedb
 I wonder if an "I'm ready!" callback wouldn't be useful in some places, say with the splash plugin or asynchronous texture loads.
 
 Plugins-wise, I need to eventually nail down some edge cases that [luaproc](https://marketplace.coronalabs.com/corona-plugins/luaproc) needs to handle, painful as this sounds. :frowning_face:
+
+All of this is medium-priority at best, favoring low.

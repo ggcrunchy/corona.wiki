@@ -63,3 +63,5 @@ A more sophisticated example of the foregoing would be swap out the shaders, tex
 (Ideally whatever finally results could be accommodated to plugins for new commands, but this suggests abstracting the useful set of operations into utilities, say in `CoronaGraphics.h`.)
 
 Other example commands might be taking statistics / timings or monolithic actions such as a 3D scene or invocation of an external compute API.
+
+This is very high-priority, but I don't feel I've got all the pieces yet.

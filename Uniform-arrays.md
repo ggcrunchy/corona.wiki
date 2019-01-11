@@ -37,7 +37,7 @@ P_UV vec4 v1 = CoronaGetVectorFromArray(CoronaVertexUserData.x), // Build a Catm
 // Modify geometry
 ```
 
-(In the example I mentioned above I also had a variant where geometry was stored in part of the array and indices elsewhere, allowing a crude form of instancing.)
+(In the use case I mentioned above I also had a variant where part of the array contained geometry and the rest indices, allowing a crude form of instancing.)
 
 How to populate? Probably table methods as per uniform userdata, but obvious candidate for [bytes arguments](https://github.com/ggcrunchy/corona/wiki/Bytes-style-arguments), too, especially if using say a C++ plugin to generate data anyway.
 

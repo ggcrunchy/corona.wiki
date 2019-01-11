@@ -14,8 +14,8 @@ for i = 1, n do -- don't necessarily know what we'll get (e.g. porting to severa
   state:SetValue(GET_A_VALUE()) -- curve components or something structured
 end
 
-rect1.fill.effect.index = 1 -- effect will use this to index a uniform (more usefully, might reference a few
-rect2.fill.effect.index = 2 -- at a time and connect them, e.g. averaging values along a curve)
+rect1.fill.effect.index = 1 -- effect will use this to index a uniform
+rect2.fill.effect.index = 2
 ```
 
 Then in the shader:

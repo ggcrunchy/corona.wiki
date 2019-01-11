@@ -1,4 +1,4 @@
-**TODO**: Most of the uniforms go unused by Corona. Can grab these, but need to figure out how much space left to declare a big array of them before attempting to grab their location. Some suggestions this might be a guessing game, say since Android steals a few too?
+**TODO**: Most of the uniforms go unused by Corona. Can grab these, but it needs to exist before we can query its location. When we declare it, of course, we need to give it a size, and this is the sticking point. Some suggestions this might be a guessing game, say since Android steals a few slots too?
 
 Motivation: way to supply a lot of data to a shader, but less cumbersome than packing into a texture. Would be expensive to honor the per-primitive uniforms policy, so don't bother and just resync if dirty when shader becomes current. This is actually powerful in its own right. (In theory could share these on some hardware, but probably not worth going down that road?) Used it in a couple ways to great effect on a DX9 game to store connected geometry and "skin" it in motion.
 

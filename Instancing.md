@@ -4,6 +4,8 @@ This is designed around drawing an instanced primitive, perhaps just a shape or 
 
 As mentioned in the proposal, a number of approaches fall out of the ability to instance things: lists of N items, but also M lists _with_ N items, i.e. multiple data frequencies. Simple iteration sans data is possible as well, though likely to be rare. The data might well outnumber the uniforms capacity, so would be fed in gradually. Depending on what was wanted, different ways are available to schedule the operation, namely an explicit count or deduced from data length.
 
+(For instance, see OpenGL's [instanced arrays](https://www.khronos.org/registry/OpenGL/extensions/ARB/ARB_instanced_arrays.txt) extension.)
+
 Would it actually rely on properties as per the proposal, say using "display object extensions" (which seem to be limited to physics at the moment)? We need at least a count (or multiple, in some modes), optionally with a data payload. This approach seems easy enough to use. Alternatively, we would have a companion custom display object that can be paired to the object we want to instance, then set count et al. via methods. But this latter approach makes lifetimes and the usage pattern a little weird, unless our auxiliary object were something like a one-child-at-most group.
 
 This is medium-priority and in any case should wait on other progress.

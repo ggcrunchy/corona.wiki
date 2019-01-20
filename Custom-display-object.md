@@ -62,6 +62,8 @@ A more sophisticated example of the foregoing would be swap out the shaders, tex
 
 (Ideally whatever finally results could be accommodated to plugins for new commands, but this suggests abstracting the useful set of operations into utilities, say in `CoronaGraphics.h`.)
 
+Regarding this last parenthetical, it seems, if the plugin is allowed to inject geometry, update the texture, update the program, and the uniforms, maybe this is enough and sufficiently general? Many of the "advanced" uses will not even touch these things.
+
 Other example commands might be taking statistics / timings or monolithic actions such as a 3D scene or invocation of an external compute API.
 
 This is very high-priority, but I don't feel I've got all the pieces yet.

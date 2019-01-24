@@ -8,4 +8,14 @@ In reviewing a bit, probably **graphics** or display object methods would provid
 
 Once instantiated, the relevant properties could probably be enumerated, on first use, by what the object in question provides, otherwise providing **nil**. (**TODO**: Off-hand, three different means of instantiation.) Before submission, would query a dirty flag and synchronize propertties.
 
+In practice we might want to be explicit that we're using a copycat? So, e.g. stuff like `xCopy` or `setFrameCopy()`, although that looks a little annoying. Not sure here.
+
+Some things, given their current list of behaviors, would be "easy" to do, e.g. circles, rects, polygons, probably images and sprites, maybe emitters.
+
+Meshes seem feasible although you'd need to resync the lists if it was allowed to only modify individual vertices, uvs, etc.
+
+Lines present a complication, since adding vertices is cumulative and there's no "correct" way to proceed once the two diverge.
+
+The various group-ish things (vanilla groups, containers, snapshots) also seem like major headaches, and probably worth just omitting.
+
 This is medium- to high-priority, if it does ultimately seem the way to go.

@@ -45,4 +45,6 @@ How to populate? Probably table methods as per uniform userdata, but obvious can
 
 Known bug to be aware of discussed [here](https://gamedev.stackexchange.com/questions/77854/how-can-i-reliably-implement-gpu-skinning-in-android) (see also the links).
 
+Also, I guess accesses with non-constants isn't guaranteed in the fragment shader, there's no real point worrying about that side of it.
+
 I consider this high-priority.

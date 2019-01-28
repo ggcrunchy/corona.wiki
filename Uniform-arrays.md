@@ -43,4 +43,6 @@ How to populate? Probably table methods as per uniform userdata, but obvious can
 
 (This feature along with some of the ideas undergirding [custom display objects](https://github.com/ggcrunchy/corona/wiki/Custom-display-object), I think, are what I was trying to elaborate, a bit clumsily perhaps, in the proposal made [here](http://feedback.coronalabs.com/forums/188732-corona-feature-requests-feedback/suggestions/7608987-display-object-instancing) and [here](http://feedback.coronalabs.com/forums/188732-corona-feature-requests-feedback/suggestions/7609740-display-object-instancing-part-2-adding-data). As discussed in those, there are actually possibilities of automating some of the patterns above, perhaps via some special display objects.)
 
+Known bug to be aware of discussed [here](https://gamedev.stackexchange.com/questions/77854/how-can-i-reliably-implement-gpu-skinning-in-android) (see also the links).
+
 I consider this high-priority.

@@ -24,8 +24,8 @@ Lines present a complication, since adding vertices is cumulative and there's no
 
 The various group-ish things (vanilla groups, containers, snapshots) also seem like major headaches, and probably worth just omitting. In particular, allowing the copycat to appear in the original's tree sounds like a disaster waiting to happen.
 
-==
+---
 
-==
+---
 
 This is medium- to high-priority, if it does ultimately seem the way to go.

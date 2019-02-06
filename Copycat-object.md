@@ -26,6 +26,23 @@ The various group-ish things (vanilla groups, containers, snapshots) also seem l
 
 ---
 
+After some review of the source, some of the important details seem to go like this:
+
+The proxy vtable stuff is the main area of focus. Objects will mostly be rerouting property accesses.
+
+The "true" objects that are able to be followed would expose some method, say `follow`, in their respective getters. The followers would have a similar-looking getter, but omitting this method and possibly a few other problem ones, e.g. `append` for lines as described above.
+
+The bulk of several getters and setters could be hoisted into auxiliary functions to allow us to change the object being queried / assigned. This would allow reusing the bulk of the logic in a follower, apart from those blacklisted as just mentioned or that need additional bookkeeping, or the type property. It would also handle the logic for **nil** assignments.
+
+Ideally the follower objects will be essentially the same type as the original aside from the different proxy table. A virtual `clone` method would be supplied to copy over the representation intact. After a call to `follow`, a flag will be set in the prototype object indicating that it has (or once had, if it's not worth cleaning it up after going unreferenced) followers. It would contain a list of pointers to any followers. A follower, on the other hand, will contain a link back to the prototype, and be unable to have its own followers.
+
+More than likely, we will usually want to clean up any followers when the prototype goes away, though there could be a flag to make them decay to a vanilla object. By the looks of it, the `onRemovedFromParent` method could be used to do cleanup in both directions.
+
+On any "did write"-type property assignment to a prototype-style object, the property will be broadcast to its followers. For each object, we do a lookup to see if it has its own value, calling its setter otherwise. If we drop a property, on the
+other hand, we call the prototype's getter and then call the follower's setter. (For some properties like colors and such, maybe we need to provide our own variants with a "memory" of the most recent values?)
+
+There are table-style properties like `fill` as well. These might require some kind of proxy object, since we'd like to reuse the prototype's, but would then need to do a copy-on-write if we assigned anything via the follower. Would this be all or nothing, or then have a sub-property list?
+
 ---
 
 This is medium- to high-priority, if it does ultimately seem the way to go.

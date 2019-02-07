@@ -30,6 +30,8 @@ for sampler types. Anything else?
 
 (Compute kernels might be a parallel but similar thing?)
 
+Most of these would produce a "shader state" object that can be used to effect these operations, obtainable from some `graphics` API for example.
+
 ---
 
 Priority-wise, this is mixed, but I think at the moment everything is related to another idea anyhow.

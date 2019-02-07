@@ -26,7 +26,7 @@ for shaders that can be rewritten,
 
 `fillSamplerType1 = "cubemap", fillSamplerType2 = "volume",`
 
-for sampler types. Anything else?
+for sampler types. Some instancing stuff would go here too. Anything else?
 
 (Compute kernels might be a parallel but similar thing?)
 

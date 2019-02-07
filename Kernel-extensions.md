@@ -14,11 +14,11 @@ Rough outline of maximal form, this being stuff in `kernel` declaration:
 
 `timeTransform = "sin", timeArg1 = 5, timeArg2 = 3,`
 
-for `CoronaTotalTime` stuff,
+for [CoronaTotalTime](https://github.com/ggcrunchy/corona/wiki/CoronaTotalTime) stuff,
 
 `wantsUniformVectors = true, resolveUniformVectorCount = true,`
 
-for uniform arrays stuff,
+for [uniform arrays](https://github.com/ggcrunchy/corona/wiki/Uniform-arrays),
 
 `isEditable = true,`
 
@@ -26,9 +26,9 @@ for shaders that can be rewritten,
 
 `fillSamplerType1 = "cubemap", fillSamplerType2 = "volume",`
 
-for sampler types. Some instancing stuff would go here too. Anything else?
+for sampler types. Some [instancing](https://github.com/ggcrunchy/corona/wiki/Instancing) stuff would go here too. Anything else?
 
-(Compute kernels might be a parallel but similar thing?)
+([Compute kernels](https://github.com/ggcrunchy/corona/wiki/Geometry-and-compute-kernels) might be a parallel but similar thing?)
 
 Most of these would produce a "shader state" object that can be used to effect these operations, obtainable from some `graphics` API for example.
 

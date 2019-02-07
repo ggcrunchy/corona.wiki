@@ -10,7 +10,7 @@ Elaborate what all of the above needs to observe. The source-affecting options a
 
 ---
 
-Rough outline of maximal form, this being stuff in `kernel` declaration:
+Rough outline of other fields in `kernel` declaration:
 
 `timeTransform = "sin", timeArg1 = 5, timeArg2 = 3,`
 

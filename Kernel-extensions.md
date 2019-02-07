@@ -12,8 +12,8 @@ Elaborate what all of the above needs to observe. The source-affecting options a
 
 Rough outline of maximal form:
 
-`kernel = {
-  -- common stuff`
+`kernel = {`
+`  -- common stuff`
 
 ---
 

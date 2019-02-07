@@ -4,4 +4,10 @@ This gloomy scenario only captures part of what's going on, of course. The time 
 
 In practice, I don't know if a wide selection of functions is necessary; those listed above are probably the most seen in the wild, maybe with some utilities for a [gcd](https://en.wikipedia.org/wiki/Greatest_common_divisor) or [lcm](https://en.wikipedia.org/wiki/Least_common_multiple) of several periods. In theory a Lua function could be `pcall()`'d as well, but rendering might be where that happens and that seems to occur amid a lockdown, of sorts. In any event, it seems appropriate alongside `isTimeDependent` as a [parameter](https://github.com/ggcrunchy/corona/wiki/Kernel-extensions) to `graphics.defineEffect`, perhaps along with a couple arguments.
 
+---
+
+I guess the flags, function, etc. would go in the `Program`. By the looks of it (for the current "GL" implementation), we can put this before the loop in `ApplyUniforms` and transform the time if the timestamp is behind.
+
+---
+
 I consider this low- to medium-priority, especially since workarounds exist.

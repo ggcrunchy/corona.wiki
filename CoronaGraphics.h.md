@@ -14,4 +14,6 @@ As with external textures, lifetime issues are a matter here, plus suspend / res
 
 Some object might only entail a minimum of up-front work for creation / destruction and otherwise behave similarly to the current set of built-ins. Maybe some careful work here would make those easier or even plugin-ifiable?
 
+Some of the other texture stuff suggests adding something here. If detected, the shader factory could attempt to rewrite the `uniform sampler2D u_FillSampler0;` and / or `uniform sampler2D u_FillSampler1;` lines in the shell. (The fill must also be ready to do accept / reject according to what is assigned here.)
+
 This is high-priority.

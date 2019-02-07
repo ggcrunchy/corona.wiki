@@ -10,10 +10,25 @@ Elaborate what all of the above needs to observe. The source-affecting options a
 
 ---
 
-Rough outline of maximal form:
+Rough outline of maximal form, this being stuff in `kernel` declaration:
 
-`kernel = {`
-`  -- common stuff`
+`timeTransform = "sin", timeArg1 = 5, timeArg2 = 3,`
+
+for `CoronaTotalTime` stuff,
+
+`wantsUniformVectors = true, resolveUniformVectorCount = true,`
+
+for uniform arrays stuff,
+
+`isEditable = true,`
+
+for shaders that can be rewritten,
+
+`fillSamplerType1 = "cubemap", fillSamplerType2 = "volume",`
+
+for sampler types. Anything else?
+
+(Compute kernels might be a parallel but similar thing?)
 
 ---
 

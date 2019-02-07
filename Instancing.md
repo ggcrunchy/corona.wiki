@@ -8,4 +8,6 @@ As mentioned in the proposal, a number of approaches fall out of the ability to 
 
 Would it actually rely on properties as per the proposal, say using "display object extensions" (which seem to be limited to physics at the moment)? We need at least a count (or multiple, in some modes), optionally with a data payload. This approach seems easy enough to use. Alternatively, we would have a companion custom display object that can be paired to the object we want to instance, then set count et al. via methods. But this latter approach makes lifetimes and the usage pattern a little weird, unless our auxiliary object were something like a one-child-at-most group.
 
+Following up on a quandary in the proposal, it looks like for vertex userdata-based shaders we could use the **z** texture coordinates to hold the index, although this rather awkwardly removes the ability to also do vertex deformation (at least, I think this is what **z** does).
+
 This is medium-priority and in any case should wait on other progress.

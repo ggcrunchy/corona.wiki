@@ -47,4 +47,14 @@ Known bug to be aware of discussed [here](https://gamedev.stackexchange.com/ques
 
 Also, I guess accesses with non-constants isn't guaranteed in the fragment shader, there's no real point worrying about that side of it.
 
+---
+
+Idea for declaration:
+
+Must have something like `uniform vec4 u_VectorArray[50]` in source if uniforms were requested, else failure.
+
+However, it could be something like `...u_VectorArray[kArraySize]`. This could be stripped of spaces and looked up in the source. If that special constant is found, the count is recalculated according to some startup evaluations: the uniforms that's "always" there, plus any uniform userdata, then masks (probably as if always using threes, unless we explicitly opt out?). We then optimistically allocate the widest bin between locations or the end. This will be the count and we cache it and also `#define` it earlier in the source. (Maybe add some stub lines that can be replaced in this way, or just one more thing to add when building the source.)
+
+---
+
 I consider this high-priority.

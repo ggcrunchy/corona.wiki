@@ -22,7 +22,7 @@ Meshes seem feasible although we'd need to resync the lists if allowed to only m
 
 Lines present a complication, since adding vertices is cumulative and there's no "correct" way to proceed once the two diverge. Text is like this as well. Then again, copycats of these would be useful even were these features blacklisted.
 
-The various group-ish things (vanilla groups, containers, snapshots) also seem like major headaches, and probably worth just omitting. In particular, allowing the copycat to appear in the original's tree sounds like a disaster waiting to happen. (For convenience, though, maybe a method to make a shallow "copy" of a stock group would be useful, where a follower is emitted for each feasible object?)
+The various group-ish things (vanilla groups, containers, snapshots) also seem like major headaches, and probably worth just omitting. In particular, allowing the copycat to appear in the original's tree sounds like a disaster waiting to happen. (For convenience, though, maybe a method to make a shallow "copy" of a stock group would be useful, where a follower is emitted for each feasible object? Then again, it would probably be better to just offer enough to do this reliably from Lua.)
 
 ---
 

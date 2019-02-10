@@ -8,6 +8,8 @@ In practice, I don't know if a wide selection of functions is necessary; those l
 
 I guess the flags, function, etc. would go in the `Program`. By the looks of it (for the current "GL" implementation), we can put this before the loop in `ApplyUniforms` and transform the time if the timestamp is behind.
 
+**EDIT**: This is in now in probation, with three choices: modulo, pingpong, and sine. (I'm also deliberating some sort of 1D noise.)
+
 ---
 
 I consider this low- to medium-priority, especially since workarounds exist.

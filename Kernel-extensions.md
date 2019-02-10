@@ -38,7 +38,7 @@ to set anything up for the `*requires` or kernel,
 
 `onActivate = Begin, onDeactivate = End,`
 
-for pre- and post-binding logic. (These would more or less have to be command-like because of when they happen, so probably following some policies such as described [here](https://github.com/ggcrunchy/corona/wiki/CoronaGraphics.h).)
+for pre- and post-binding logic. (These would more or less have to be command-like because of when they happen, so probably following some policies such as described [here](https://github.com/ggcrunchy/corona/wiki/CoronaGraphics.h). This might be too much trouble.)
 
 Some [instancing](https://github.com/ggcrunchy/corona/wiki/Instancing) stuff would go here too. Anything else?
 

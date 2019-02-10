@@ -31,7 +31,11 @@ for sampler types,
 `fragmentRequires = { requires = "other", snippet = [[blah]] }, vertexRequires = { --[[ ditto ]] },`
 
 for incorporating pre-registered snippets (ideally with redundancy checks and topological sorting),
- 
+
+`fragmentPrelude = [[blah]], vertexPrelude = [[blah]],`
+
+to set anything up for the `*requires` or kernel,
+
 `onActivate = Begin, onDeactivate = End,`
 
 for pre- and post-binding logic. (These would more or less have to be command-like because of when they happen, so probably following some policies such as described [here](https://github.com/ggcrunchy/corona/wiki/CoronaGraphics.h).)

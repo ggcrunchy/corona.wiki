@@ -20,9 +20,9 @@ for [CoronaTotalTime](https://github.com/ggcrunchy/corona/wiki/CoronaTotalTime) 
 
 for [uniform arrays](https://github.com/ggcrunchy/corona/wiki/Uniform-arrays),
 
-`isEditable = true,`
+`isReleasable = true,`
 
-for shaders that can be rewritten,
+for shaders that need not persist (should not outright remove them since they might be in use),
 
 `fillSamplerType1 = "cubemap", fillSamplerType2 = "volume",`
 
@@ -34,7 +34,7 @@ for incorporating pre-registered snippets (ideally with redundancy checks and to
 
 `fragmentPrelude = [[blah]], vertexPrelude = [[blah]],`
 
-to set anything up for the `*requires` or kernel,
+to set anything up for the `*requires` or kernel (maybe something for varyings too),
 
 `onActivate = Begin, onDeactivate = End,`
 

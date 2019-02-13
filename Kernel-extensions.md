@@ -36,6 +36,10 @@ for incorporating pre-registered snippets (ideally with redundancy checks and to
 
 to set anything up for the `*requires` or kernel (maybe something for varyings too),
 
+`isUnit = true,`
+
+or `canTakeSprite` maybe, to improve how effects are applied to sprites,
+
 `onActivate = Begin, onDeactivate = End,`
 
 for pre- and post-binding logic. (These would more or less have to be command-like because of when they happen, so probably following some policies such as described [here](https://github.com/ggcrunchy/corona/wiki/CoronaGraphics.h). This might be too much trouble.)

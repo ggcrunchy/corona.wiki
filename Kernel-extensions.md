@@ -30,7 +30,7 @@ to not defer loading,
 
 `onActivate = Begin, onDeactivate = End,`
 
-for pre- and post-binding logic. (These would more or less have to be command-like because of when they happen, so probably following some policies such as described [here](https://github.com/ggcrunchy/corona/wiki/CoronaGraphics.h). This might be too much trouble. Actually, I'm now thinking some sort of "state" instruction set would be a good common ground.)
+for pre- and post-binding logic. (These would more or less have to be command-like because of when they happen, so probably following some policies such as described [here](https://github.com/ggcrunchy/corona/wiki/CoronaGraphics.h). This might be too much trouble. Actually, I'm now thinking some sort of "state" [command](https://github.com/ggcrunchy/corona/wiki/Custom-display-object) set would be a good common ground.)
 
 Some [instancing](https://github.com/ggcrunchy/corona/wiki/Instancing) stuff would go here too. Anything else?
 

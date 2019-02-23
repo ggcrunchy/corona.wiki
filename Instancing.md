@@ -8,6 +8,22 @@ As mentioned in the proposal, a number of approaches fall out of the ability to 
 
 Would it actually rely on properties as per the proposal, say using "display object extensions" (which seem to be limited to physics at the moment)? We need at least a count (or multiple, in some modes), optionally with a data payload. This approach seems easy enough to use. Alternatively, we would have a companion custom display object that can be paired to the object we want to instance, then set count et al. via methods. But this latter approach makes lifetimes and the usage pattern a little weird, unless our auxiliary object were something like a one-child-at-most group.
 
+---
+
 Following up on a quandary in the proposal, it looks like for vertex userdata-based shaders we could use the **z** texture coordinates to hold the index, although this rather awkwardly removes the ability to also do vertex deformation (at least, I think this is what **z** does).
+
+Having looked into it a bit more, I think doing this properly would expand upon the "program mods" a bit, with the attributes and accompanying code adjusted a bit. There would also be some sort of prologue and epilogue commands emitted into the buffer that would basically rewind (during software instancing) to update the index and loop on the geometry. This would be maintained through some data structure also shared by the draw commands, perhaps, and in theory could coalesce identical instanced geometries, perhaps upgrading them from software to hardware if a threshold were crossed, though that would be an optimization.
+
+In any case, some sort of `CoronaInstanceIndex` or similar would be `#define`'d into the vertex kernel's header.
+
+For **default** geometry, the texture's **z** ought to work; if we want an **instanced25D** mod, the position's **z** is available, although the attribute needs to be 3-component (thus might not be appropriate to just spruce up **25D**). The index macro would be `#define`d as `a_TexCoord.z` or `a_Position.z`, respectively.
+
+Indexed meshes (and maybe other things?) present a complication in already being on the GPU, so stuffing the index into the vertex is a non-starter. However, since these are also not batched, we could use a uniform component. In fact, it looks as though, when considered as a soup of `vec4`s, there might be some unused space anyway. We could pack a few together and alter the corresponding `#define`s to smooth it away. Anyhow, this would entail an **instancedIndexMesh** or **instancedOnGPU** mod. The index macro would be, say, `u_Floats.z`.
+
+If hardware instancing is available, there would be variants for each of the above. The attributes would remain as the default. The index macro would be whatever the platform provides, e.g. `gl_InstanceId`.
+
+3D would probably just add a variant for all the foregoing, though **25D** presents an interesting case. In "default", we might just add another **w** component to one attribute and put the index there, or simply introduce a one-component index attribute.
+
+---
 
 This is medium-priority and in any case should wait on other progress.

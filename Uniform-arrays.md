@@ -55,6 +55,8 @@ Must have something like `uniform vec4 u_VectorArray[50]` in source if uniforms 
 
 However, it could be something like `...u_VectorArray[kArraySize]`. This could be stripped of spaces and looked up in the source. If that special constant is found, the count is recalculated according to some startup evaluations: the uniforms that's "always" there, plus any uniform userdata, then masks (probably as if always using threes, unless we explicitly opt out?). We then optimistically allocate the widest bin between locations or the end. This will be the count and we cache it and also `#define` it earlier in the source. (Maybe add some stub lines that can be replaced in this way, or just one more thing to add when building the source.)
 
+**Update**: This seems to be in at least the basic working stages. Now Corona will give a conservative estimate of the available uniforms and then eagerly allocate them all, or you can opt for a lower count in the effect declaration.
+
 ---
 
 I consider this high-priority.

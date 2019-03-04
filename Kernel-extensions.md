@@ -12,14 +12,6 @@ for shaders that need not persist (should not outright remove them since they mi
 
 for sampler types,
 
-`requires = { requires = "other", snippet = [[blah]] },`
-
-for incorporating pre-registered snippets (ideally with redundancy checks and topological sorting),
-
-`fragmentPrelude = [[blah]], vertexPrelude = [[blah]],`
-
-to set anything up for the `*requires` or kernel (maybe something for varyings too),
-
 `isUnit = true,`
 
 or `canTakeSprite` maybe, to improve how effects are applied to sprites,

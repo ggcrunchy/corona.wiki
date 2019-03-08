@@ -57,6 +57,10 @@ However, it could be something like `...u_VectorArray[kArraySize]`. This could b
 
 **Update**: This seems to be in at least the basic working stages. Now Corona will give a conservative estimate of the available uniforms and then eagerly allocate them all, or you can opt for a lower count in the effect declaration.
 
+**Problems**: If the effect is never drawn once some ranges are dirtied, it might never see the update and become unsynchronized. **URGGH** Observer pattern? Or do a full sync if too old?
+
+Another way to opt in to using uniform arrays would be via a name, thus allowing sharing among effects. This would run into the same problem just mentioned, but an eventual fix is probably no worse. Some lifetime details would differ a little. Importantly, this would immediately pave the way to uniform buffers when supported.
+
 ---
 
 I consider this high-priority.

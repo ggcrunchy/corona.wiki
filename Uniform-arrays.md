@@ -61,6 +61,12 @@ However, it could be something like `...u_VectorArray[kArraySize]`. This could b
 
 Another way to opt in to using uniform arrays would be via a name, thus allowing sharing among effects. This would run into the same problem just mentioned, but an eventual fix is probably no worse. Some lifetime details would differ a little. Importantly, this would immediately pave the way to uniform buffers when supported.
 
+**Update #2**: It seems like the real way to go is to allow the uniform array to be created externally and passed in to `graphics.defineEffect`, perhaps still allowing a one-shot one to be made as now. This largely obviates the "state", since the array itself would do the job, and rather elegantly; the remaining roles can probably be serviced by free functions. Provision might still be offered for instantiable effects that never use vectors.
+
+At some point this could be streamlined with the bytes approach?
+
+The lifetime needs to be hammered out a little. The array could also probably be accessed now via the effect, so the aforementioned one-shots would still be assignable.
+
 ---
 
 I consider this high-priority.

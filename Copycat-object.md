@@ -43,6 +43,8 @@ other hand, we call the prototype's getter and then call the follower's setter. 
 
 There are table-style properties like `fill` as well. These might require some kind of proxy object, since we'd like to reuse the prototype's, but would then need to do a copy-on-write if we assigned anything via the follower. Would this be all or nothing, or then have a sub-property list?
 
+**Update**: This probably needs some clone logic provided by Corona proper, and _maybe_ the cleanup, but it seems the rest can be achieved in Lua through some metatable augmentation and policies.
+
 ---
 
 This is medium- to high-priority, if it does ultimately seem the way to go.

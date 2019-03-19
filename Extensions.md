@@ -2,12 +2,6 @@ These are some extensions that have some relevance to other ideas, in particular
 
 ---
 
-Atomic:
-
-[Image atomic](https://www.khronos.org/registry/OpenGL/extensions/OES/OES_shader_image_atomic.txt): 3.1
-
----
-
 Compression:
 
 [ASTC HDR](https://www.khronos.org/registry/OpenGL/extensions/KHR/KHR_texture_compression_astc_hdr.txt): 1.0

@@ -30,23 +30,19 @@ Compression:
 
 ---
 
-Depth:
+Depth and stencil:
 
-[24-bit depth buffers](https://www.khronos.org/registry/OpenGL/extensions/OES/OES_depth24.txt): 1.0
+[Depth texture](https://www.khronos.org/registry/OpenGL/extensions/OES/OES_depth_texture.txt): 2.0
 
-[32-bit depth buffers](https://www.khronos.org/registry/OpenGL/extensions/OES/OES_depth32.txt): 1.0
+[Packed depth-stencil](https://www.khronos.org/registry/OpenGL/extensions/OES/OES_packed_depth_stencil.txt): 2.0
 
 [1-bit stencil buffers](https://www.khronos.org/registry/OpenGL/extensions/OES/OES_stencil1.txt): 1.0
 
 [4-bit stencil buffers](https://www.khronos.org/registry/OpenGL/extensions/OES/OES_stencil4.txt): 1.0
 
-[Depth texture](https://www.khronos.org/registry/OpenGL/extensions/OES/OES_depth_texture.txt): 2.0
+[24-bit depth buffers](https://www.khronos.org/registry/OpenGL/extensions/OES/OES_depth24.txt): 1.0
 
----
-
-Depth-stencil:
-
-[Packed depth-stencil](https://www.khronos.org/registry/OpenGL/extensions/OES/OES_packed_depth_stencil.txt): 2.0
+[32-bit depth buffers](https://www.khronos.org/registry/OpenGL/extensions/OES/OES_depth32.txt): 1.0
 
 ---
 

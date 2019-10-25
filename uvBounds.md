@@ -9,3 +9,5 @@ This almost certainly belongs in the file with all the Lua proxies, where "conte
 **Update**: I've now added **textureBounds** and **textureVertices** to all shape objects (this includes images and sprites), via the path. This is maybe overkill but allowed one call site; they could be hoisted into the display objects proper if necessary. The names better reflects Corona's own terminology.
 
 This is low- to medium-priority since it can be worked around.
+
+**Update**: The pull request for this has been accepted and should wind up in a daily build soon.

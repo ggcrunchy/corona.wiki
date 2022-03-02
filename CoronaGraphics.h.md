@@ -17,3 +17,5 @@ Some object might only entail a minimum of up-front work for creation / destruct
 Some of the other texture stuff suggests adding something here. If detected, the shader factory could attempt to rewrite the `uniform sampler2D u_FillSampler0;` and / or `uniform sampler2D u_FillSampler1;` lines in the shell. (The fill must also be ready to do accept / reject according to what is assigned here.)
 
 This is high-priority.
+
+**UPDATE**: Much of this has been implemented in "Custom Objects" #1-3 awaiting pull request [here](https://github.com/coronalabs/corona/pulls) (or as part of the current [WIP](WIPs)).

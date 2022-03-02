@@ -7,3 +7,8 @@ I'm thinking there are avenues for this, say a variant of the [capture](https://
 For reference, the protocol I followed is [as follows](https://ggcrunchy.github.io/corona-plugin-docs/DOCS/ByteReader/policy.html), but this is a bit more heavyweight / open-ended since it was meant to share among various plugins.
 
 This is low- to medium-priority but is fairly minimal.
+
+**UPDATE**: The motivation here is somewhat like SDL's [RW_ops](https://wiki.libsdl.org/SDL_RWops), albeit with readable or writeable objects of some sort.
+
+A tentative API has been provided [here](https://github.com/ggcrunchy/corona/blob/Memory/librtt/Corona/CoronaMemory.h) and [here](https://github.com/ggcrunchy/corona/blob/Memory/librtt/Corona/CoronaMemory.cpp), but has neither been tested nor incorporated into plugins or engine APIs.
+

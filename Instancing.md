@@ -31,3 +31,7 @@ If hardware instancing is available, there would be variants for each of the abo
 ---
 
 This is medium-priority and in any case should wait on other progress.
+
+**UPDATE**: In [this plugin](https://github.com/ggcrunchy/solar2d-plugins/tree/master/engine_testing/custom-objects-test3) and a couple of its samples, based on ["custom objects" #3](https://github.com/coronalabs/corona/pulls), the software version of instancing is demonstrated. This follows some of the ideas above.
+
+Hardware instancing is also available in [this WIP](WIPs), at least on Mac. This will be a bit spotty, since extension support must be queried for this feature.

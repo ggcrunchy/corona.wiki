@@ -70,3 +70,7 @@ The lifetime needs to be hammered out a little. The array could also probably be
 ---
 
 I consider this high-priority.
+
+**UPDATE**: This has been implemented (as a plugin / samples) [here](https://github.com/ggcrunchy/solar2d-plugins/tree/master/engine_testing/custom-objects-test3), in terms of ["Custom objects" #3](https://github.com/coronalabs/corona/pulls).
+
+The uniform is assigned lazily, rather than trying to couple it up-front.

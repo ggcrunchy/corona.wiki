@@ -17,3 +17,5 @@ Something like `local n = state:GetUniformsCount()` makes sense too.
 The `isReleasable` flag naturally suggests a `state:Release()`. This would only prevent new accesses to the shader and state, leaving in place any current uses.
 
 A way to change the uniforms within the hierarchy might be useful, with one possibility being to add little [command](https://github.com/ggcrunchy/corona/wiki/Custom-display-object) objects where appropriate, say ones made by `local setter = state:newUniformsSetter()`. This idea might need some iteration, yet.
+
+**UPDATE**: This has all been implemented, albeit in different ways.

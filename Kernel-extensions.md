@@ -33,3 +33,5 @@ Many of these would produce a ["shader state"](https://github.com/ggcrunchy/coro
 ---
 
 Priority-wise, this is mixed, but I think at the moment everything is related to another idea anyhow.
+
+**UPDATE**: The uniform vectors and "is releasable" bits, have now been achieved in different ways.

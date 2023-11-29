@@ -45,4 +45,7 @@ Some stuff in some shape or another (a few have been submitted but not pulled):
 
 Idea-land:
 
-TODO!
+* Redesign shell transforms around a shell generator, that would be regression-tested to produce the current versions available now
+   > Less finicky (order of operations; preprocessor assumptions; etc.) than current text substitution scheme
+   > Vulkan would benefit as well, as it also needs to do this even with standard shell, due to transform from old GLSL
+* More stuff

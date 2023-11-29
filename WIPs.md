@@ -50,4 +50,5 @@ Idea-land:
    Less finicky (order of operations; preprocessor assumptions; etc.) than current text substitution scheme.
    Vulkan would benefit as well, as it also needs to do this even with standard shell, due to transform from old GLSL.
 * Add support for mods and such with [Armoda](https://github.com/icculus/armoda).
+* WASM as a plugin backend... sort of ties into the native compilers feature
 * More stuff

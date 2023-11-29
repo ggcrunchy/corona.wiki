@@ -21,3 +21,28 @@ Some of this would stomp on, say, the Vulkan repo, if that were sync'd first.
 ```
 
 `platform/windows/Corona.Simulator.Native.Library.Win32/Main.cpp` needs similar changes.
+
+---
+
+Some stuff in some shape or another (a few have been submitted but not pulled):
+
+* Secondary image fill, to use composite effects with objects having a fixed image, such as images and sprites
+* Converting polygons to tri-strips (extend to meshes)
+* TODO: look into how aggressively data was being updated
+* Writers, for text and particles (might also have implications for vertex compression)
+* Some optimization with deformed rects when switching shader variant
+* Non-image masks
+* Wuffs support for image loading (seems to offer some speedup, at least on Windows)
+* Similar for Android? (not sure where this is at)
+* Tuning the GC, in particular when doing captures (ditto)
+* Minor capture fixes
+* Also for some image loading
+* Also something related to how outlines respected byte order... forgot the finer details :D
+* And the GL packing thing
+* Some depth and stencil stuff to revive
+
+---
+
+Idea-land:
+
+TODO!

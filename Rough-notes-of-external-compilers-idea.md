@@ -47,6 +47,8 @@ zig!
 
 		possibly better alternative would be, say, _INLINE_ZIG(...), _INLINE_C(...), _INLINE_RUST(...)
 		
+              in C case, might be able to use, say, https://github.com/q66/cffi-lua (sounds like libffi itself support iOS)
+
 		anyhow, would gather that string, add it to a new file and export a function (with signature...), do the lookup, then replace with that
 		
 			in build could all go in one DLL

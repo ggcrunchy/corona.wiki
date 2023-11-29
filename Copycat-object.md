@@ -1,6 +1,6 @@
 **TODO**: Fill this in!
 
-(This is basically revisiting the idea [here](http://feedback.coronalabs.com/forums/188732-corona-feature-requests-feedback/suggestions/3606178-copycat-object) in light of some ideas hashed out in the other page mentioned next.)
+(This is basically revisiting the idea [here](http://web.archive.org/web/20190201134239/http://feedback.coronalabs.com:80/forums/188732-corona-sdk-feature-requests-feedback/suggestions/3606178-copycat-object) in light of some ideas hashed out in the other page mentioned next.)
 
 Other possibilities for the name: follower, mimic, shadow. The last one already has graphical connotations, though (in fact, this would be a handy use for it). The names are never quite right, since the ability to make individual properties independent (not just via the parent) would be quite helpful.
 

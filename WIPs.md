@@ -51,4 +51,6 @@ Idea-land:
    Vulkan would benefit as well, as it also needs to do this even with standard shell, due to transform from old GLSL.
 * Add support for mods and such with [Armoda](https://github.com/icculus/armoda).
 * WASM as a plugin backend... sort of ties into the native compilers feature
+* Atlasing at run-time for acceptable textures... want to rebase texCoord rect; could use some hybrid approach: vertex userdata if free, else store index there and use swath of vertex uniforms... else? (e.g. since these are useful for other things)
+* Could, say, normal maps be repurposed to use vertex uniforms?
 * More stuff

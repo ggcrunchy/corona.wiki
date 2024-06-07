@@ -40,6 +40,9 @@ Some stuff in some shape or another (a few have been submitted but not pulled):
 * Also something related to how outlines respected byte order... forgot the finer details :D
 * And the GL packing thing
 * Some depth and stencil stuff to revive
+* NaN-boxing is basically functional (original 32-bit patch + 64-bit version), bar some light userdata corner case testing
+* Integer patch seems to be functional too (want to eventually integrate NaN-boxing and do something like light userdata approach, too)
+* Custom **build.settings** callbacks seem to be functional and so far implemented on Windows&rarr;Windows builds
 
 ---
 
@@ -59,4 +62,8 @@ Idea-land:
    Exploring OVM from [Onyx](https://github.com/onyx-lang/onyx), too, e.g. via **build.settings** idea
 * Atlasing at run-time for acceptable textures... want to rebase texCoord rect; could use some hybrid approach: vertex userdata if free, else store index there and use swath of vertex uniforms... else? (e.g. since these are useful for other things)
 * Could, say, normal maps be repurposed to use vertex uniforms?
+* Some sort of "inline function" syntax for above-mentioned **build.settings** logic to allow embedding non-Lua 5.1 code
+* Explore [polar stroking](https://github.com/SixLabors/ImageSharp.Drawing/discussions/295)
+* Indexed meshes currently always must be on GPU, but should be possible to provide normally (obviously complicates batching, though)
+* For that matter, sub-mesh (or sub-texture) updates
 * More stuff

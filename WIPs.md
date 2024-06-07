@@ -50,6 +50,7 @@ Idea-land:
    Less finicky (order of operations; preprocessor assumptions; etc.) than current text substitution scheme.
    Vulkan would benefit as well, as it also needs to do this even with standard shell, due to transform from old GLSL.
 * Add support for mods and such with [Armoda](https://github.com/icculus/armoda).
+
    Armoda falls down on some songs&mdash;ones provided with [https://github.com/binji/raw-wasm](raw-wasm), for example&mdash;so probably not worth integrating... but now have a test case for a `CoronaGraphics`-ish audio thing
 * WASM as a plugin backend... sort of ties into the native compilers feature
    Quite robust test with aforemention **raw-wasm** and also **quickjs-ng** + **WASM3** + **libopenmpt**
